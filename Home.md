@@ -1,0 +1,4 @@
+<h1>EFactory Home Page</h1><h3>Data storing automation solution for manufacturing team</h3><Br>
+This is solution for Manufacturing based cooperate. I noticed multiple employees having the multiple numbers since they are working with manual based data collecting method like paper based and sharing excel sheets within their team. This solution were proposed to them to automate the factory related data collecting method.
+<Br><img width="612" alt="image" src="https://github.com/user-attachments/assets/e84d56bd-0129-4ef9-a2e0-8d2fb4528122">
+
